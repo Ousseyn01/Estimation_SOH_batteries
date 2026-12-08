@@ -1,0 +1,9 @@
+modèle,approche,test,MAE,Biais,RMSE,% surestimation > 2 pts,Erreur RUL80 (EFC),énergie (Wh)
+GRU (baseline),vitesse,cellules jamais vues,6.886858,-1.8254871,12.561015,27.354995472036087,126.093216,1.161
+GRU (baseline),vitesse,famille jamais vue,9.241592,-3.4274058,15.251645,29.38543750315147,169.17697,1.161
+ElasticNet,vitesse,cellules jamais vues,5.1221786,1.8966079,7.7950034,35.785136109179575,123.10562,0.705
+ElasticNet,vitesse,famille jamais vue,8.372815,1.3358656,8.346334,35.59618932460047,142.28294,0.705
+Sparse GPR,directe ancrée,cellules jamais vues,3.3360062,0.43400493,4.5579724,23.228543023049248,114.05498,1.335
+Sparse GPR,directe ancrée,famille jamais vue,7.2716937,-3.380257,11.770144,30.395677876432124,249.52344,1.335
+LightGBM,directe ancrée,cellules jamais vues,3.2830405,0.8957268,4.627011,23.935592109904018,103.00533,1.426
+LightGBM,directe ancrée,famille jamais vue,5.0008883,0.28741646,7.333404,27.716862832321098,196.13191,1.426

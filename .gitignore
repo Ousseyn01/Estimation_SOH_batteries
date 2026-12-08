@@ -1,0 +1,7 @@
+# données : non versionnées
+data/*.parquet
+data/predictions/
+# fichiers générés
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scipy
+statsmodels
+scikit-learn
+lightgbm>=4.0
+torch
+matplotlib
+plotly
+streamlit>=1.40
+jupyter
+codecarbon  # optionnel : mesure de l'énergie
