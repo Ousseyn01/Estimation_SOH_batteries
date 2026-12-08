@@ -67,5 +67,5 @@ Les notebooks s'exécutent dans l'ordre. Le notebook 03 recalcule les prédictio
 Python · pandas · scikit-learn · LightGBM · PyTorch · SciPy / statsmodels · Plotly · Streamlit
 
 ## Auteur
-**Ousseynou Ndiaye**, M1 Big Data, Université de Pau et des Pays de l'Adour.
+**Ousseynou Ndiaye**, M1 Mathématiques appliquées - Parcours Big Data, Université de Pau et des Pays de l'Adour.
 Projet mené initialement en équipe avec Mouhamadou Amadou Sidy Maiga et Parfait Kiemde.
