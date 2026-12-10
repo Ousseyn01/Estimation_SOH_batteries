@@ -1,0 +1,7 @@
+numpy
+pandas
+pyarrow
+lightgbm>=4.0
+scikit-learn
+plotly
+streamlit>=1.40

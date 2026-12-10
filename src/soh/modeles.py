@@ -9,7 +9,10 @@ Deux approches :
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
-import torch
+try:  # PyTorch ne sert qu'à entraîner le GRU et le Sparse GPR : l'interface s'en passe
+    import torch
+except ImportError:
+    torch = None
 
 from .variables import FEATS as FEATS_DIRECT, make_rows, origin_features
 

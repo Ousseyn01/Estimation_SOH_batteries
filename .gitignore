@@ -1,5 +1,5 @@
 # données : non versionnées
-data/*.parquet
+#data/*.parquet
 data/predictions/
 # fichiers générés
 __pycache__/
